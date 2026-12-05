@@ -74,7 +74,7 @@ Schemat bazy powstaje tylko z plików w `supabase/migrations/`. Na projekt w chm
 
 ```bash
 npx supabase@3 login                       # raz: logowanie w przeglądarce
-npx supabase@3 link --project-ref <ref>    # raz: <ref> to identyfikator z adresu panelu (…/project/<ref>); zapyta o hasło bazy
+npx supabase@3 link --project-ref ooucrzhiphgmfrijwsnr   # raz: identyfikator z adresu panelu; może zapytać o hasło bazy
 npx supabase@3 db push --remote            # wysyła nowe migracje, potwierdź „y”
 ```
 
@@ -104,7 +104,7 @@ Jednorazowa konfiguracja (robi ją właściciel kont):
    npx vercel@68 link     # nowy projekt „fitato”, wykryte ustawienia Vite zostaw bez zmian
    ```
    `link` tworzy plik `.vercel/project.json` (folder jest w `.gitignore`) z polami `orgId` i `projectId`.
-2. W Vercel: projekt → Settings → Environment Variables → `VITE_SUPABASE_URL` i `VITE_SUPABASE_ANON_KEY` dla środowiska **Production**.
+2. W Vercel: projekt → Settings → Environment Variables → `VITE_SUPABASE_URL` i `VITE_SUPABASE_ANON_KEY` dla środowiska **Production**. Nie oznaczaj ich jako **Sensitive** (w CLI: `--no-sensitive`, typ Config): to wartości publiczne, a build w GitHub Actions musi je odczytać przez `vercel pull`.
 3. Token: vercel.com → Account Settings → Tokens → Create.
 4. GitHub: repozytorium → Settings → Secrets and variables → Actions → **New repository secret**, trzy sekrety:
    - `VERCEL_TOKEN`: token z punktu 3,
@@ -119,10 +119,10 @@ Jednorazowa konfiguracja (robi ją właściciel kont):
 - Skrypty tylko z tej strony.
 - Style z tej strony i inline. Biblioteka powiadomień wstrzykuje własne style, a część komponentów ma atrybut `style`.
 - Obrazy z tej strony i z `blob:` (podgląd zdjęcia), fonty z tej strony i z `data:`.
-- Połączenia tylko do Supabase (`https://*.supabase.co`) i do `https://api.anthropic.com`.
+- Połączenia tylko do projektu Supabase (`https://ooucrzhiphgmfrijwsnr.supabase.co`) i do `https://api.anthropic.com`.
 - Zakaz osadzania strony w ramkach.
 
-Po utworzeniu projektu Supabase można zawęzić `*.supabase.co` do jego adresu. Wszystkie przekierowania prowadzą do `index.html`, bo nawigacją zajmuje się React Router.
+Po przejściu na inny projekt Supabase trzeba tu podmienić adres. Wszystkie przekierowania prowadzą do `index.html`, bo nawigacją zajmuje się React Router.
 
 ## Klucz API Claude
 
