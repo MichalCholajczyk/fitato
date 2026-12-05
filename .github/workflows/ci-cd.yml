@@ -1,6 +1,7 @@
 # Potok CI/CD Fitato.
-# Teraz: każdy push i pull request przechodzi sprawdzenie typów, testy i build.
-# Po podłączeniu Vercela dojdzie job "deploy": wdroży main na produkcję tylko wtedy, gdy ten job przejdzie.
+# 1. Każdy push i pull request: sprawdzenie typów, testy i build.
+# 2. Tylko push na main i tylko gdy krok 1 przeszedł: wdrożenie produkcyjne na Vercel przez Vercel CLI.
+# vercel.json wyłącza wdrożenia z Gita, więc na stronę nie trafia nic z pominięciem testów.
 name: CI/CD
 
 on:
@@ -29,3 +30,38 @@ jobs:
         run: npm test
       - name: Build
         run: npm run build
+
+  deploy:
+    name: Wdrożenie na Vercel (produkcja)
+    needs: test
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    # Jedno wdrożenie naraz: następne czeka, zamiast przerywać trwające.
+    concurrency:
+      group: produkcja
+      cancel-in-progress: false
+    # Środowisko pokazuje historię wdrożeń w repozytorium, z adresem każdego z nich.
+    environment:
+      name: produkcja
+      url: ${{ steps.wdrozenie.outputs.url }}
+    env:
+      VERCEL_ORG_ID: ${{ secrets.VERCEL_ORG_ID }}
+      VERCEL_PROJECT_ID: ${{ secrets.VERCEL_PROJECT_ID }}
+      VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 26
+          cache: npm
+      - name: Instalacja Vercel CLI
+        run: npm install --global vercel@68
+      - name: Ustawienia projektu i zmienne środowiskowe z Vercela
+        run: vercel pull --yes --environment=production --token="$VERCEL_TOKEN"
+      - name: Build produkcyjny
+        run: vercel build --prod --token="$VERCEL_TOKEN"
+      - name: Wdrożenie
+        id: wdrozenie
+        run: |
+          url=$(vercel deploy --prebuilt --prod --token="$VERCEL_TOKEN")
+          echo "url=$url" >> "$GITHUB_OUTPUT"
