@@ -1,11 +1,11 @@
 import type { Goal, Sex } from "./types";
 
 export const ACTIVITY_LEVELS = [
-  { level: 1, pal: 1.2, label: "Siedzący tryb życia", hint: "Praca przy biurku, brak ćwiczeń" },
-  { level: 2, pal: 1.375, label: "Lekka aktywność", hint: "Ćwiczenia 1–3 razy w tygodniu" },
-  { level: 3, pal: 1.55, label: "Umiarkowana aktywność", hint: "Ćwiczenia 3–5 razy w tygodniu" },
-  { level: 4, pal: 1.725, label: "Duża aktywność", hint: "Ćwiczenia 6–7 razy w tygodniu" },
-  { level: 5, pal: 1.9, label: "Bardzo duża aktywność", hint: "Praca fizyczna i treningi" },
+  { level: 1, pal: 1.2, label: "Siedząca (bez treningów)" },
+  { level: 2, pal: 1.375, label: "Lekka (1–3 treningi/tydz.)" },
+  { level: 3, pal: 1.55, label: "Umiarkowana (3–5 treningów/tydz.)" },
+  { level: 4, pal: 1.725, label: "Duża (6–7 treningów/tydz.)" },
+  { level: 5, pal: 1.9, label: "Bardzo duża (praca fizyczna i treningi)" },
 ] as const;
 
 export const GOALS: { id: Goal; label: string; kcalDelta: number }[] = [

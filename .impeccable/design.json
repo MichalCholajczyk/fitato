@@ -1,0 +1,845 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-05T16:38:17.084Z",
+  "title": "Design System: Fitato",
+  "extensions": {
+    "colorMeta": {
+      "surface": {
+        "role": "neutral",
+        "displayName": "Szarozielony papier",
+        "canonical": "#f3f5f4",
+        "oklch": "oklch(96.8% 0.002 165.1)",
+        "dark": "#0f1411",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#232424",
+          "#3f403f",
+          "#5c5e5d",
+          "#7f8180",
+          "#a3a5a4",
+          "#c9cbca",
+          "#eeefee"
+        ]
+      },
+      "card": {
+        "role": "neutral",
+        "displayName": "Biała karta",
+        "canonical": "#ffffff",
+        "oklch": "oklch(100.0% 0.000 89.9)",
+        "dark": "#1a201c",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#242424",
+          "#404040",
+          "#5d5d5d",
+          "#808080",
+          "#a4a4a4",
+          "#cacaca",
+          "#eeeeee"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Atrament",
+        "canonical": "#191c1a",
+        "oklch": "oklch(22.2% 0.006 156.7)",
+        "dark": "#e1e3df",
+        "tonalRamp": [
+          "#0a0c0b",
+          "#222523",
+          "#3d413e",
+          "#5b5f5c",
+          "#7d817f",
+          "#a2a6a3",
+          "#c8cbc9",
+          "#edefed"
+        ]
+      },
+      "ink-2": {
+        "role": "neutral",
+        "displayName": "Atrament 2",
+        "canonical": "#404943",
+        "oklch": "oklch(39.5% 0.015 156.4)",
+        "dark": "#bfc9c1",
+        "tonalRamp": [
+          "#080c0a",
+          "#202622",
+          "#3a423d",
+          "#57605a",
+          "#79837c",
+          "#9ea7a1",
+          "#c5cdc7",
+          "#eaf0ec"
+        ]
+      },
+      "ink-3": {
+        "role": "neutral",
+        "displayName": "Atrament 3",
+        "canonical": "#636b66",
+        "oklch": "oklch(51.9% 0.012 158.6)",
+        "dark": "#8b938d",
+        "tonalRamp": [
+          "#090c0a",
+          "#202522",
+          "#3b423d",
+          "#58605b",
+          "#7a837d",
+          "#9fa7a2",
+          "#c6ccc8",
+          "#ebf0ed"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Linia",
+        "canonical": "#e0e4e1",
+        "oklch": "oklch(91.5% 0.006 153.8)",
+        "dark": "#2c332f",
+        "tonalRamp": [
+          "#0a0c0a",
+          "#222523",
+          "#3e413e",
+          "#5b5f5c",
+          "#7e817e",
+          "#a2a6a3",
+          "#c8cbc9",
+          "#edefed"
+        ]
+      },
+      "outline": {
+        "role": "neutral",
+        "displayName": "Obrys",
+        "canonical": "#707973",
+        "oklch": "oklch(56.7% 0.014 156.8)",
+        "dark": "#89938c",
+        "tonalRamp": [
+          "#090c0a",
+          "#202622",
+          "#3a423d",
+          "#57605a",
+          "#7a837d",
+          "#9ea7a1",
+          "#c5cdc8",
+          "#eaf0ec"
+        ]
+      },
+      "primary": {
+        "role": "primary",
+        "displayName": "Zieleń Fitato",
+        "canonical": "#2a6b4c",
+        "oklch": "oklch(47.7% 0.084 159.9)",
+        "dark": "#98d5b2",
+        "tonalRamp": [
+          "#000f06",
+          "#012c1a",
+          "#0e4c31",
+          "#2b6c4d",
+          "#50906f",
+          "#79b494",
+          "#a8d8bd",
+          "#d5f9e4"
+        ]
+      },
+      "on-primary": {
+        "role": "primary",
+        "displayName": "Na zieleni",
+        "canonical": "#ffffff",
+        "oklch": "oklch(100.0% 0.000 89.9)",
+        "dark": "#003920",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#242424",
+          "#404040",
+          "#5d5d5d",
+          "#808080",
+          "#a4a4a4",
+          "#cacaca",
+          "#eeeeee"
+        ]
+      },
+      "tonal": {
+        "role": "secondary",
+        "displayName": "Tonalna szałwia",
+        "canonical": "#d4e8dc",
+        "oklch": "oklch(91.3% 0.027 159.5)",
+        "dark": "#2a3a31",
+        "tonalRamp": [
+          "#060d09",
+          "#1c2721",
+          "#35443b",
+          "#516258",
+          "#73857b",
+          "#98aa9f",
+          "#c0cfc6",
+          "#e7f2eb"
+        ]
+      },
+      "on-tonal": {
+        "role": "secondary",
+        "displayName": "Na szałwii",
+        "canonical": "#10301f",
+        "oklch": "oklch(27.9% 0.050 157.6)",
+        "dark": "#d2e8da",
+        "tonalRamp": [
+          "#020f07",
+          "#14291d",
+          "#2b4736",
+          "#466653",
+          "#688a75",
+          "#8dae9a",
+          "#b8d2c1",
+          "#e0f5e7"
+        ]
+      },
+      "mint": {
+        "role": "secondary",
+        "displayName": "Mięta",
+        "canonical": "#b4f1cb",
+        "oklch": "oklch(90.7% 0.081 157.0)",
+        "dark": "#1f4a34",
+        "tonalRamp": [
+          "#000f06",
+          "#022c18",
+          "#164b30",
+          "#316b4b",
+          "#558f6d",
+          "#7db392",
+          "#abd7bb",
+          "#d7f8e3"
+        ]
+      },
+      "on-mint": {
+        "role": "secondary",
+        "displayName": "Na mięcie",
+        "canonical": "#0f5132",
+        "oklch": "oklch(38.6% 0.083 157.5)",
+        "dark": "#b4f1cb",
+        "tonalRamp": [
+          "#000f06",
+          "#002d18",
+          "#134b30",
+          "#2f6c4b",
+          "#538f6d",
+          "#7bb492",
+          "#aad7bb",
+          "#d6f9e3"
+        ]
+      },
+      "pill": {
+        "role": "secondary",
+        "displayName": "Pigułka nawigacji",
+        "canonical": "#b4f1cb",
+        "oklch": "oklch(90.7% 0.081 157.0)",
+        "dark": "#a8e6c0",
+        "tonalRamp": [
+          "#000f06",
+          "#022c18",
+          "#164b30",
+          "#316b4b",
+          "#558f6d",
+          "#7db392",
+          "#abd7bb",
+          "#d7f8e3"
+        ]
+      },
+      "on-pill": {
+        "role": "secondary",
+        "displayName": "Na pigułce",
+        "canonical": "#0f5132",
+        "oklch": "oklch(38.6% 0.083 157.5)",
+        "dark": "#00391f",
+        "tonalRamp": [
+          "#000f06",
+          "#002d18",
+          "#134b30",
+          "#2f6c4b",
+          "#538f6d",
+          "#7bb492",
+          "#aad7bb",
+          "#d6f9e3"
+        ]
+      },
+      "ring-track": {
+        "role": "neutral",
+        "displayName": "Tor pierścienia",
+        "canonical": "#e2ebe5",
+        "oklch": "oklch(93.2% 0.012 157.0)",
+        "dark": "#2a332e",
+        "tonalRamp": [
+          "#090c0a",
+          "#212522",
+          "#3b423d",
+          "#58605b",
+          "#7a837d",
+          "#9fa7a2",
+          "#c6ccc8",
+          "#ebf0ec"
+        ]
+      },
+      "error": {
+        "role": "neutral",
+        "displayName": "Błąd",
+        "canonical": "#ba1a1a",
+        "oklch": "oklch(50.6% 0.193 27.7)",
+        "dark": "#ffb4ab",
+        "tonalRamp": [
+          "#1f0000",
+          "#4b0002",
+          "#7c0207",
+          "#b10710",
+          "#dc4139",
+          "#fe7366",
+          "#ffb5ab",
+          "#fee9e6"
+        ]
+      },
+      "error-soft": {
+        "role": "neutral",
+        "displayName": "Miękki błąd",
+        "canonical": "#ffdad6",
+        "oklch": "oklch(91.8% 0.042 25.2)",
+        "dark": "#5c1f1a",
+        "tonalRamp": [
+          "#140706",
+          "#311e1c",
+          "#523835",
+          "#745552",
+          "#987774",
+          "#bc9c98",
+          "#dec3c0",
+          "#fee9e7"
+        ]
+      },
+      "protein": {
+        "role": "tertiary",
+        "displayName": "Białko",
+        "canonical": "#4a7cf0",
+        "oklch": "oklch(61.2% 0.183 264.2)",
+        "dark": "#4a7cf0",
+        "tonalRamp": [
+          "#000035",
+          "#021863",
+          "#0f3396",
+          "#2652c3",
+          "#4778ec",
+          "#76a2fe",
+          "#b1cbff",
+          "#e7effe"
+        ]
+      },
+      "protein-ink": {
+        "role": "tertiary",
+        "displayName": "Białko, duże liczby",
+        "canonical": "#3a68d8",
+        "oklch": "oklch(54.8% 0.179 264.4)",
+        "dark": "#a9c1ff",
+        "tonalRamp": [
+          "#000134",
+          "#031862",
+          "#113394",
+          "#2853c1",
+          "#4878ea",
+          "#77a1ff",
+          "#b1cbfe",
+          "#e7effe"
+        ]
+      },
+      "protein-track": {
+        "role": "tertiary",
+        "displayName": "Białko, tor paska",
+        "canonical": "#e2e9fd",
+        "oklch": "oklch(93.5% 0.028 270.4)",
+        "dark": "#26314f",
+        "tonalRamp": [
+          "#090b12",
+          "#20242e",
+          "#3a3f4e",
+          "#575d6e",
+          "#7a8092",
+          "#9ea4b6",
+          "#c5cad9",
+          "#eaeef9"
+        ]
+      },
+      "carbs": {
+        "role": "tertiary",
+        "displayName": "Węglowodany",
+        "canonical": "#f5a524",
+        "oklch": "oklch(78.2% 0.158 72.3)",
+        "dark": "#f5a524",
+        "tonalRamp": [
+          "#130900",
+          "#341f01",
+          "#593801",
+          "#805200",
+          "#ae7207",
+          "#dc931c",
+          "#f9be71",
+          "#feebd4"
+        ]
+      },
+      "carbs-ink": {
+        "role": "tertiary",
+        "displayName": "Węglowodany, duże liczby",
+        "canonical": "#b87000",
+        "oklch": "oklch(61.0% 0.135 66.7)",
+        "dark": "#ffc870",
+        "tonalRamp": [
+          "#140800",
+          "#361d00",
+          "#5c3601",
+          "#845003",
+          "#b36e07",
+          "#d99445",
+          "#f7be83",
+          "#ffebd7"
+        ]
+      },
+      "carbs-track": {
+        "role": "tertiary",
+        "displayName": "Węglowodany, tor paska",
+        "canonical": "#fdf0d8",
+        "oklch": "oklch(95.9% 0.035 82.9)",
+        "dark": "#3b311f",
+        "tonalRamp": [
+          "#0f0a03",
+          "#2a2316",
+          "#483e2d",
+          "#675c48",
+          "#8a7f69",
+          "#aea38e",
+          "#d3c9b8",
+          "#f5eee0"
+        ]
+      },
+      "fat": {
+        "role": "tertiary",
+        "displayName": "Tłuszcz",
+        "canonical": "#ef6461",
+        "oklch": "oklch(67.7% 0.173 24.1)",
+        "dark": "#ef6461",
+        "tonalRamp": [
+          "#1f0001",
+          "#4b0007",
+          "#7c0012",
+          "#aa2028",
+          "#d44b4a",
+          "#f97772",
+          "#ffb5af",
+          "#ffe9e6"
+        ]
+      },
+      "fat-ink": {
+        "role": "tertiary",
+        "displayName": "Tłuszcz, duże liczby",
+        "canonical": "#e0504c",
+        "oklch": "oklch(62.6% 0.180 25.4)",
+        "dark": "#ff9e99",
+        "tonalRamp": [
+          "#1f0001",
+          "#4b0005",
+          "#7c020f",
+          "#ac1921",
+          "#d74744",
+          "#fc746d",
+          "#feb5ae",
+          "#fee9e7"
+        ]
+      },
+      "fat-track": {
+        "role": "tertiary",
+        "displayName": "Tłuszcz, tor paska",
+        "canonical": "#fce3e1",
+        "oklch": "oklch(93.6% 0.028 23.2)",
+        "dark": "#432a29",
+        "tonalRamp": [
+          "#110908",
+          "#2d201f",
+          "#4c3b39",
+          "#6d5856",
+          "#907a78",
+          "#b49f9d",
+          "#d8c6c4",
+          "#f9ebea"
+        ]
+      },
+      "potato": {
+        "role": "tertiary",
+        "displayName": "Ziemniak",
+        "canonical": "#e2b36a",
+        "oklch": "oklch(79.4% 0.106 77.3)",
+        "dark": "#e2b36a",
+        "tonalRamp": [
+          "#120900",
+          "#322000",
+          "#563901",
+          "#7d5500",
+          "#a3772b",
+          "#c79d5a",
+          "#e7c591",
+          "#ffecd0"
+        ]
+      },
+      "potato-spot": {
+        "role": "tertiary",
+        "displayName": "Plamki ziemniaka",
+        "canonical": "#c08a44",
+        "oklch": "oklch(67.3% 0.109 71.1)",
+        "dark": "#c08a44",
+        "tonalRamp": [
+          "#140800",
+          "#351e00",
+          "#593700",
+          "#815201",
+          "#a9742c",
+          "#cc9a5a",
+          "#ecc291",
+          "#ffebd4"
+        ]
+      },
+      "potato-ink": {
+        "role": "tertiary",
+        "displayName": "Kontur ziemniaka",
+        "canonical": "#4a3215",
+        "oklch": "oklch(33.9% 0.055 69.1)",
+        "dark": "#4a3215",
+        "tonalRamp": [
+          "#130800",
+          "#31200d",
+          "#513b21",
+          "#72583b",
+          "#967b5c",
+          "#ba9f82",
+          "#dcc6af",
+          "#fdebd9"
+        ]
+      }
+    },
+    "colorSchemes": {
+      "light": {
+        "source": "src/index.css @theme",
+        "themeColor": "#f3f5f4"
+      },
+      "dark": {
+        "source": "src/index.css @media (prefers-color-scheme: dark)",
+        "themeColor": "#0f1411",
+        "note": "Barwy wypełnień makro (protein, carbs, fat) i ziemniaka nie są nadpisywane."
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Nazwa Fitato na ekranie logowania i rejestracji."
+      },
+      "ring-numeral": {
+        "displayName": "Liczba pierścienia",
+        "purpose": "kcal zostało / ponad cel w środku pierścienia."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Nagłówek dnia na Dzienniku i powitanie „Cześć!” w ankiecie startowej; tylko te dwa ekrany mają duży nagłówek."
+      },
+      "stat": {
+        "displayName": "Stat",
+        "purpose": "Cztery liczby podsumowania wpisu; makro w kolorach *-ink."
+      },
+      "title-lg": {
+        "displayName": "Title large",
+        "purpose": "Imię na karcie profilu."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Tytuł TopBar i zakładki Profil, cyfra dnia w pasku tygodnia."
+      },
+      "title-sm": {
+        "displayName": "Title small",
+        "purpose": "Nagłówki sekcji i kart (700); nazwy posiłków (500)."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Treść pól, nazwy wpisów."
+      },
+      "body-sm": {
+        "displayName": "Body small",
+        "purpose": "Linie kcal i makro, opisy, chipy i segmenty (500)."
+      },
+      "button": {
+        "displayName": "Button",
+        "purpose": "Etykiety .btn."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Podniesiona etykieta pola, dni tygodnia, etykiety nawigacji, stopka."
+      }
+    },
+    "fonts": {
+      "family": "Roboto",
+      "weights": [
+        400,
+        500,
+        700
+      ],
+      "source": "@fontsource/roboto (hostowane lokalnie)"
+    },
+    "shadows": [
+      {
+        "name": "stroke-outline",
+        "value": "inset 0 0 0 1px var(--color-outline)",
+        "purpose": "Obrys btn-outline, chipów i segmented; linia, nie uniesienie."
+      },
+      {
+        "name": "stroke-focus",
+        "value": "inset 0 0 0 2px var(--color-primary)",
+        "purpose": "Fokus pola .field."
+      },
+      {
+        "name": "stroke-invalid",
+        "value": "inset 0 0 0 2px var(--color-error)",
+        "purpose": "Pole z data-invalid."
+      }
+    ],
+    "stateLayers": [
+      {
+        "name": "hover-on-fill",
+        "value": "color-mix(in srgb, <fill>, <on-fill> 8%)",
+        "purpose": "Najechanie na przyciski wypełnione; tylko (hover: hover) and (pointer: fine)."
+      },
+      {
+        "name": "hover-transparent",
+        "value": "color-mix(in srgb, var(--color-primary) 8%, transparent)",
+        "purpose": "Najechanie na przyciski bez tła, chipy, segmenty."
+      },
+      {
+        "name": "press-nav",
+        "value": "primary 12%",
+        "purpose": "Naciśnięcie pigułki nawigacji i dnia tygodnia."
+      },
+      {
+        "name": "row-hover / row-press",
+        "value": "color-mix(in srgb, var(--color-ink) 4% / 6%, transparent)",
+        "purpose": "Wiersz wpisu w karcie posiłku."
+      },
+      {
+        "name": "focus-ring",
+        "value": "outline: 2px solid var(--color-primary); outline-offset: 2px",
+        "purpose": "Każdy :focus-visible."
+      },
+      {
+        "name": "selection",
+        "value": "color-mix(in srgb, var(--color-primary) 28%, transparent)",
+        "purpose": "::selection."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-out",
+        "value": "cubic-bezier(0.23, 1, 0.32, 1)",
+        "purpose": "Domyślna krzywa: naciśnięcie, etykieta pola, pierścień, paski, fade-in."
+      },
+      {
+        "name": "press",
+        "value": "transform 120ms var(--ease-out); scale(0.97), ikonowe scale(0.92)",
+        "purpose": "Naciśnięcie przycisku; nie jest bramkowane reduced-motion."
+      },
+      {
+        "name": "state-color",
+        "value": "background-color 150ms ease",
+        "purpose": "Warstwy stanu, zmiana koloru chipów i wierszy."
+      },
+      {
+        "name": "ring",
+        "value": "stroke-dashoffset 700ms var(--ease-out), stroke 300ms ease",
+        "purpose": "Pierścień kcal; tylko prefers-reduced-motion: no-preference."
+      },
+      {
+        "name": "bars",
+        "value": "width 700ms var(--ease-out)",
+        "purpose": "Paski makro; tylko prefers-reduced-motion: no-preference."
+      },
+      {
+        "name": "wobble",
+        "value": "1.1s ease-in-out infinite alternate, rotate ±7deg, translateY -4px, origin 50% 85%",
+        "purpose": "Ziemniak przy liczeniu AI; tylko prefers-reduced-motion: no-preference."
+      },
+      {
+        "name": "fade-in",
+        "value": "220ms var(--ease-out), opacity 0 i translateY 6px",
+        "purpose": "Wejście stanów i formularza; tylko prefers-reduced-motion: no-preference."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "md",
+        "value": "768px",
+        "purpose": "Dolna nawigacja znika, pojawia się górny pasek."
+      }
+    ],
+    "containers": [
+      {
+        "name": "app",
+        "value": "576px (max-w-xl), padding 0 16px"
+      },
+      {
+        "name": "auth",
+        "value": "384px (max-w-sm)"
+      }
+    ],
+    "assets": {
+      "raster": "Brak. Żaden obraz rastrowy nie jest częścią produktu.",
+      "mascot": "Ziemniak: inline SVG w src/components/Potato.tsx, ten sam rysunek w public/favicon.svg; autorski.",
+      "icons": "lucide-react.",
+      "fonts": "Roboto 400/500/700 z @fontsource/roboto."
+    },
+    "knownGaps": [
+      "Paski makro nie sygnalizują przekroczenia celu (zatrzymują się na 100%), choć pierścień kcal zmienia się na error. Otwarte świadomie po recenzji wykończenia."
+    ]
+  },
+  "components": [
+    {
+      "name": "Przycisk główny",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Jedna główna akcja ekranu: Oszacuj, Dodaj do dziennika, Zaloguj się.",
+      "html": "<button class=\"ds-btn-primary\"><svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14\"/><path d=\"M12 5v14\"/></svg>Dodaj do dziennika</button>",
+      "css": ".ds-btn-primary{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 20px;border:none;border-radius:14px;font:500 15px/1 Roboto,ui-sans-serif,system-ui,sans-serif;cursor:pointer;transition:transform 120ms var(--ease-out),background-color 150ms ease;background:var(--color-primary);color:var(--color-on-primary);} .ds-btn-primary:hover{background:color-mix(in srgb,var(--color-primary),var(--color-on-primary) 8%);} .ds-btn-primary:focus-visible{outline:2px solid var(--color-primary);outline-offset:2px;} .ds-btn-primary:active{transform:scale(0.97);}"
+    },
+    {
+      "name": "Przycisk tonalny",
+      "kind": "button",
+      "refersTo": "button-tonal",
+      "description": "Akcja drugiego rzędu, np. Edytuj profil.",
+      "html": "<button class=\"ds-btn-tonal\">Edytuj profil</button>",
+      "css": ".ds-btn-tonal{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 20px;border:none;border-radius:14px;font:500 15px/1 Roboto,ui-sans-serif,system-ui,sans-serif;cursor:pointer;transition:transform 120ms var(--ease-out),background-color 150ms ease;background:var(--color-tonal);color:var(--color-on-tonal);} .ds-btn-tonal:hover{background:color-mix(in srgb,var(--color-tonal),var(--color-on-tonal) 8%);} .ds-btn-tonal:focus-visible{outline:2px solid var(--color-primary);outline-offset:2px;} .ds-btn-tonal:active{transform:scale(0.97);}"
+    },
+    {
+      "name": "Przycisk z obrysem",
+      "kind": "button",
+      "refersTo": "button-outline",
+      "description": "Akcja alternatywna: Wyloguj się, Wpisz ręcznie, Anuluj.",
+      "html": "<button class=\"ds-btn-outline\">Wpisz ręcznie</button>",
+      "css": ".ds-btn-outline{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 20px;border:none;border-radius:14px;font:500 15px/1 Roboto,ui-sans-serif,system-ui,sans-serif;cursor:pointer;transition:transform 120ms var(--ease-out),background-color 150ms ease;background:transparent;box-shadow:inset 0 0 0 1px var(--color-outline);color:var(--color-primary);} .ds-btn-outline:hover{background:color-mix(in srgb,var(--color-primary) 8%,transparent);} .ds-btn-outline:focus-visible{outline:2px solid var(--color-primary);outline-offset:2px;} .ds-btn-outline:active{transform:scale(0.97);}"
+    },
+    {
+      "name": "Okrągłe tonalne +",
+      "kind": "button",
+      "refersTo": "button-icon-tonal",
+      "description": "Dodanie wpisu do posiłku; ten sam kształt ma przycisk kalendarza (48 px).",
+      "html": "<button class=\"ds-btn-icon-tonal\" aria-label=\"Dodaj do: Śniadanie\"><svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14\"/><path d=\"M12 5v14\"/></svg></button>",
+      "css": ".ds-btn-icon-tonal{display:inline-grid;place-items:center;width:44px;height:44px;border:none;border-radius:9999px;background:var(--color-tonal);color:var(--color-on-tonal);cursor:pointer;transition:transform 120ms var(--ease-out),background-color 150ms ease;} .ds-btn-icon-tonal:hover{background:color-mix(in srgb,var(--color-tonal),var(--color-on-tonal) 8%);} .ds-btn-icon-tonal:focus-visible{outline:2px solid var(--color-primary);outline-offset:2px;} .ds-btn-icon-tonal:active{transform:scale(0.92);}"
+    },
+    {
+      "name": "Pole wypełnione z pływającą etykietą",
+      "kind": "input",
+      "refersTo": "field",
+      "description": "Pole Material 3: etykieta w środku, przy fokusie zielona ramka wewnętrzna.",
+      "html": "<label class=\"ds-field\"><input class=\"ds-field-control\" value=\"320\" inputmode=\"decimal\"><span class=\"ds-field-label\">Kalorie</span><span class=\"ds-field-suffix\">kcal</span></label>",
+      "css": ".ds-field{position:relative;display:block;border-radius:14px;background:var(--color-card);transition:box-shadow 150ms ease;font-family:Roboto,ui-sans-serif,system-ui,sans-serif;} .ds-field:focus-within{box-shadow:inset 0 0 0 2px var(--color-primary);} .ds-field-control{display:block;width:100%;box-sizing:border-box;min-height:56px;padding:24px 56px 7px 16px;border:none;border-radius:14px;background:transparent;font-size:16px;line-height:24px;color:var(--color-ink);outline:none;} .ds-field-label{position:absolute;top:8px;left:16px;font-size:12px;line-height:16px;color:var(--color-ink-2);pointer-events:none;} .ds-field-suffix{position:absolute;right:16px;top:24px;line-height:24px;color:var(--color-ink-2);pointer-events:none;}"
+    },
+    {
+      "name": "Chip wyboru",
+      "kind": "chip",
+      "refersTo": "chip",
+      "description": "Wybór jednej opcji (cel) na ukrytym polu radio; wybrany jest tonalny z ikoną Check.",
+      "html": "<div class=\"ds-chips\"><span class=\"ds-chip ds-chip-on\"><svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\" style=\"width:18px;height:18px\"><path d=\"M20 6 9 17l-5-5\"/></svg>Utrzymać wagę</span><span class=\"ds-chip\">Schudnąć</span></div>",
+      "css": ".ds-chips{display:flex;flex-wrap:wrap;gap:8px;font-family:Roboto,ui-sans-serif,system-ui,sans-serif;} .ds-chip{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 16px;border-radius:10px;box-shadow:inset 0 0 0 1px var(--color-outline);font-size:14px;font-weight:500;color:var(--color-ink);cursor:pointer;transition:background-color 150ms ease;} .ds-chip:hover{background:color-mix(in srgb,var(--color-primary) 8%,transparent);} .ds-chip-on,.ds-chip-on:hover{background:var(--color-tonal);color:var(--color-on-tonal);box-shadow:none;}"
+    },
+    {
+      "name": "Karta posiłku",
+      "kind": "card",
+      "refersTo": "card",
+      "description": "Biała karta 24 px: miętowy kafelek ikony, nazwa, linia kcal i makro, tonalne +.",
+      "html": "<section class=\"ds-card\"><span class=\"ds-tile\"><svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M10 2v2\"/><path d=\"M14 2v2\"/><path d=\"M16 8a1 1 0 0 1 1 1v8a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V9a1 1 0 0 1 1-1h14a4 4 0 1 1 0 8h-1\"/><path d=\"M6 2v2\"/></svg></span><div class=\"ds-meal\"><h3>Śniadanie</h3><p>432 kcal · B 16 · W 72 · T 8</p></div><button class=\"ds-plus\" aria-label=\"Dodaj do: Śniadanie\"><svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14\"/><path d=\"M12 5v14\"/></svg></button></section>",
+      "css": ".ds-card{display:flex;align-items:center;gap:12px;padding:14px 12px 14px 14px;border-radius:24px;background:var(--color-card);font-family:Roboto,ui-sans-serif,system-ui,sans-serif;} .ds-tile{display:grid;place-items:center;width:44px;height:44px;flex:none;border-radius:12px;background:var(--color-mint);color:var(--color-on-mint);} .ds-meal{flex:1;min-width:0;} .ds-meal h3{margin:0;font-size:16px;line-height:24px;font-weight:500;color:var(--color-ink);} .ds-meal p{margin:0;font-size:14px;line-height:20px;color:var(--color-ink-2);font-variant-numeric:tabular-nums;} .ds-plus{display:grid;place-items:center;width:44px;height:44px;border:none;border-radius:9999px;background:var(--color-tonal);color:var(--color-on-tonal);cursor:pointer;} .ds-plus:hover{background:color-mix(in srgb,var(--color-tonal),var(--color-on-tonal) 8%);} .ds-plus:focus-visible{outline:2px solid var(--color-primary);outline-offset:2px;}"
+    },
+    {
+      "name": "Dolna nawigacja",
+      "kind": "nav",
+      "refersTo": "nav-indicator-active",
+      "description": "Telefon: dwie zakładki, aktywna w pigułce z wypełnioną ikoną.",
+      "html": "<nav class=\"ds-nav\"><a class=\"ds-nav-item\" aria-current=\"page\" href=\"#\"><span class=\"ds-nav-pill\"><svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H19a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1H6.5a1 1 0 0 1 0-5H20\"/><path d=\"M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H19a1 1 0 0 1 1 1v14H6.5A2.5 2.5 0 0 0 4 19.5Z\" fill=\"currentColor\"/></svg></span>Dziennik</a><a class=\"ds-nav-item\" href=\"#\"><span class=\"ds-nav-pill\"><svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"8\" r=\"5\"/><path d=\"M20 21a8 8 0 0 0-16 0\"/></svg></span>Profil</a></nav>",
+      "css": ".ds-nav{display:grid;grid-template-columns:1fr 1fr;background:var(--color-card);font-family:Roboto,ui-sans-serif,system-ui,sans-serif;} .ds-nav-item{display:flex;flex-direction:column;align-items:center;gap:4px;padding:12px 0 16px;font-size:12px;font-weight:500;color:var(--color-ink-2);text-decoration:none;} .ds-nav-item[aria-current=page]{color:var(--color-ink);} .ds-nav-pill{display:grid;place-items:center;width:64px;height:32px;border-radius:9999px;transition:background-color 200ms;} .ds-nav-pill svg{width:22px;height:22px;} .ds-nav-item:not([aria-current]) .ds-nav-pill svg path[fill]{display:none;} .ds-nav-item[aria-current=page] .ds-nav-pill{background:var(--color-pill);color:var(--color-on-pill);} .ds-nav-item:focus-visible{outline:2px solid var(--color-primary);outline-offset:2px;}"
+    },
+    {
+      "name": "Paski makro",
+      "kind": "custom",
+      "refersTo": "card",
+      "description": "Wiersze makro z karty podsumowania: kropka, nazwa, zjedzone / cel i pasek 6 px na torze.",
+      "html": "<div class=\"ds-macros\"><div><p><span><i style=\"background:var(--color-protein)\"></i>Białko</span><span><b>68</b> / 120 g</span></p><div class=\"ds-track\" style=\"background:var(--color-protein-track)\"><div style=\"width:57%;background:var(--color-protein)\"></div></div></div><div><p><span><i style=\"background:var(--color-carbs)\"></i>Węgle</span><span><b>177</b> / 216 g</span></p><div class=\"ds-track\" style=\"background:var(--color-carbs-track)\"><div style=\"width:82%;background:var(--color-carbs)\"></div></div></div><div><p><span><i style=\"background:var(--color-fat)\"></i>Tłuszcz</span><span><b>36</b> / 64 g</span></p><div class=\"ds-track\" style=\"background:var(--color-fat-track)\"><div style=\"width:56%;background:var(--color-fat)\"></div></div></div></div>",
+      "css": ".ds-macros{display:grid;gap:14px;max-width:220px;font-family:Roboto,ui-sans-serif,system-ui,sans-serif;} .ds-macros p{display:flex;justify-content:space-between;align-items:baseline;margin:0;font-size:14px;color:var(--color-ink);} .ds-macros p span{display:flex;align-items:center;gap:8px;} .ds-macros p span:last-child{color:var(--color-ink-2);font-variant-numeric:tabular-nums;} .ds-macros b{color:var(--color-ink);} .ds-macros i{width:8px;height:8px;border-radius:9999px;} .ds-track{margin-top:6px;height:6px;border-radius:9999px;overflow:hidden;} .ds-track div{height:100%;border-radius:9999px;transition:width 700ms var(--ease-out);}"
+    }
+  ],
+  "narrative": {
+    "northStar": "Spokojny dziennik z ziemniakiem",
+    "overview": "Fitato wygląda jak porządna aplikacja Material 3, a nie jak żart: jasne szarozielone tło, białe karty z dużym zaokrągleniem, jedna zieleń jako akcent i kolorowe makro. Parodię niosą tylko ziemniak (rysowany wektorowo, z rumieńcami i lekko przechylony) oraz zielone „o” w nazwie, które udaje literówkę w „Fitatu”. Wygląd przypiął zespół zrzutami ekranu (`ref-dziennik.png`, `ref-ekrany.webp`) słowami „zmiana wizji UI. Ma wyglądem być podobny do tego co widzisz w zrzutach ekranu.”; ze zrzutów wzięto wygląd, nie funkcje.\n\nGęstość jest telefonowa: jedna kolumna do 576 px, cele dotyku co najmniej 44 px, liczby duże i tabelaryczne. Głębię daje kontrast tonalny (białe karty na tle `surface`, w kartach pola w kolorze tła), nie cienie. Ciemny motyw idzie za systemem (`prefers-color-scheme`) i podmienia te same tokeny, więc komponenty nie mają osobnych wariantów ciemnych.\n\nStrona ma się zachowywać jak aplikacja zainstalowana, choć nie jest PWA: brak niebieskiego błysku przy dotyku, 16 px w polach (iOS nie powiększa strony), `touch-action: manipulation`, bezpieczne marginesy wycięć (`viewport-fit=cover`, `.pt-safe`, `.pb-safe`), `interactive-widget=resizes-content`, `theme-color` osobno dla jasnego (#f3f5f4) i ciemnego (#0f1411) motywu, a zaznaczenie, kursor tekstowy, kontrolki natywne i pasek przewijania biorą kolory z palety.",
+    "keyCharacteristics": [
+      "Jeden akcent: zieleń `primary`; czerwień `error` tylko dla przekroczenia celu i usuwania.",
+      "Makro zawsze w tych samych barwach: białko niebieskie, węglowodany bursztynowe, tłuszcz koralowy.",
+      "Płasko: białe karty 24 px na szarozielonym tle, bez cieni rzucanych.",
+      "Roboto 400/500/700 hostowany lokalnie, cyfry tabelaryczne w każdej zmieniającej się liczbie.",
+      "Ziemniak w SVG w pustych stanach, przy liczeniu AI, przy logowaniu i w stopce.",
+      "Ruch krótki, z krzywą `--ease-out`, i włączany tylko przy `prefers-reduced-motion: no-preference`."
+    ],
+    "rules": [
+      {
+        "name": "The One Green Rule",
+        "body": "Jedyny akcent interfejsu to `primary` i jego pochodne tonalne. Barwy makro są danymi, a `error` pojawia się tylko przy przekroczeniu celu i przy usuwaniu.",
+        "section": "colors"
+      },
+      {
+        "name": "The Fixed Macro Colors Rule",
+        "body": "Białko jest zawsze niebieskie, węglowodany bursztynowe, tłuszcz koralowy: w kropce, pasku, pasku proporcji i w liczbie. Kolejność też jest stała: białko, węgle, tłuszcz.",
+        "section": "colors"
+      },
+      {
+        "name": "The Large-Ink Rule",
+        "body": "`carbs-ink` i `fat-ink` spełniają tylko próg 3:1 dla dużego tekstu na białej karcie, dlatego wolno ich używać wyłącznie na liczby co najmniej 24 px. Mniejszy tekst o makro pisze się w `ink` albo `ink-2` z kolorową kropką obok.",
+        "section": "colors"
+      },
+      {
+        "name": "The Paired Tokens Rule",
+        "body": "Każde wypełnienie ma swoją parę `on-*` (`primary`/`on-primary`, `tonal`/`on-tonal`, `mint`/`on-mint`, `pill`/`on-pill`). Tekstu na wypełnieniu nie bierze się z innej pary.",
+        "section": "colors"
+      },
+      {
+        "name": "The Tabular Numbers Rule",
+        "body": "Każda liczba, która się zmienia albo stoi w kolumnie (kcal, gramy, dni w pasku tygodnia, wiersze profilu), ma klasę `.tabular`.",
+        "section": "typography"
+      },
+      {
+        "name": "The Headline Rule",
+        "body": "Duży nagłówek 28 px mają tylko Dziennik i ankieta startowa, tak jak na zrzutach. Pozostałe ekrany, także zakładka Profil, zaczynają się tytułem 18 px / 500 w pasku wysokim 64 px.",
+        "section": "typography"
+      },
+      {
+        "name": "The Flat Card Rule",
+        "body": "Nic nie rzuca cienia. Jeśli element trzeba wyróżnić, dostaje inne tło tonalne albo obrys `inset`.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Real-Pointer Hover Rule",
+        "body": "Warstwy najechania istnieją tylko pod `(hover: hover) and (pointer: fine)` (w CSS jawnie, w Tailwind 4 przez wariant `hover:`), żeby na telefonie nic się nie „przyklejało”.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do trzymaj jeden akcent: `primary` dla głównej akcji, wyboru i fokusu, `tonal` dla drugiego rzędu.",
+      "Do pokazuj makro zawsze w kolejności białko, węgle, tłuszcz i w ich stałych barwach (`protein`, `carbs`, `fat`).",
+      "Do używaj `*-ink` makro tylko na liczby co najmniej 24 px; mniejszy tekst w `ink` lub `ink-2` z kolorową kropką.",
+      "Do dawaj każdej zmieniającej się liczbie `.tabular`.",
+      "Do stawiaj białe karty 24 px na `surface`, a pola wewnątrz kart w kolorze `surface`.",
+      "Do zostawiaj pola na 16 px i cele dotyku na co najmniej 44 px.",
+      "Do bramkuj warstwy najechania przez `(hover: hover) and (pointer: fine)`, a animacje treści przez `prefers-reduced-motion: no-preference`.",
+      "Do używaj ziemniaka w SVG w pustych stanach i przy czekaniu na AI.",
+      "Do dodawaj nowy kolor jako parę tokenów w `@theme` z ciemnym odpowiednikiem w bloku `prefers-color-scheme: dark`."
+    ],
+    "donts": [
+      "Don't dodawaj cieni rzucanych ani drugiego koloru akcentu.",
+      "Don't używaj `error` poza przekroczeniem celu, błędem pola i usuwaniem.",
+      "Don't zamieniaj ani mieszaj barw makro między składnikami.",
+      "Don't dawaj dużego nagłówka 28 px innym ekranom niż Dziennik i ankieta startowa.",
+      "Don't wstawiaj ziemniaka jako obrazka rastrowego ani emoji; jest jeden rysunek SVG.",
+      "Don't kopiuj logo, kolorów ani ekranów Fitatu 1:1.",
+      "Don't wpisuj kolorów na sztywno w komponentach interfejsu; bierz tokeny, żeby działał ciemny motyw (rumieńce i blaski w oczach ziemniaka to część rysunku, nie wzór)."
+    ]
+  }
+}

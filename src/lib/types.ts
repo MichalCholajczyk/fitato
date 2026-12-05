@@ -5,6 +5,7 @@ export type EntrySource = "ai_photo" | "ai_text" | "manual";
 
 export interface Profile {
   id: string;
+  display_name: string | null;
   sex: Sex;
   birth_date: string;
   height_cm: number;

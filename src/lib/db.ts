@@ -30,6 +30,12 @@ export async function fetchEntries(userId: string, day: string): Promise<FoodEnt
   return data as FoodEntry[];
 }
 
+export async function fetchEntry(id: string): Promise<FoodEntry | null> {
+  const { data, error } = await supabase.from("food_entries").select("*").eq("id", id).maybeSingle();
+  if (error) throw error;
+  return data as FoodEntry | null;
+}
+
 export async function addEntry(input: EntryInput): Promise<FoodEntry> {
   const { data, error } = await supabase.from("food_entries").insert(input).select().single();
   if (error) throw error;

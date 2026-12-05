@@ -26,16 +26,32 @@ export function addDays(iso: string, days: number): string {
 }
 
 const longFormat = new Intl.DateTimeFormat("pl-PL", { weekday: "long", day: "numeric", month: "long" });
+const shortFormat = new Intl.DateTimeFormat("pl-PL", { day: "numeric", month: "long" });
 
+/** „Dzisiaj”, „Wczoraj”, „Jutro” albo data, np. „30 listopada”. */
 export function dayLabel(iso: string, today: string): string {
-  if (iso === today) return "Dziś";
+  if (iso === today) return "Dzisiaj";
   if (iso === addDays(today, -1)) return "Wczoraj";
   if (iso === addDays(today, 1)) return "Jutro";
-  return longFormat.format(fromISO(iso));
+  return shortDate(iso);
 }
-
-const shortFormat = new Intl.DateTimeFormat("pl-PL", { day: "numeric", month: "long" });
 
 export function shortDate(iso: string): string {
   return shortFormat.format(fromISO(iso));
+}
+
+/** Np. „sobota, 5 grudnia”. */
+export function longDate(iso: string): string {
+  return longFormat.format(fromISO(iso));
+}
+
+/** Siedem dni (od poniedziałku do niedzieli) tygodnia, w którym leży `iso`. */
+export function weekDays(iso: string): string[] {
+  const monday = addDays(iso, -((fromISO(iso).getDay() + 6) % 7));
+  return Array.from({ length: 7 }, (_, i) => addDays(monday, i));
+}
+
+/** Adres dziennika dla danego dnia; dzisiejszy dzień nie potrzebuje parametru. */
+export function diaryPath(day: string): string {
+  return day === todayISO() ? "/" : `/?dzien=${day}`;
 }

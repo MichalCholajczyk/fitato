@@ -3,6 +3,7 @@
 
 create table public.profiles (
   id uuid primary key references auth.users (id) on delete cascade,
+  display_name text check (char_length(display_name) between 1 and 40),
   sex text not null check (sex in ('female', 'male')),
   birth_date date not null check (birth_date >= date '1900-01-01'),
   height_cm numeric(5, 1) not null check (height_cm between 100 and 250),

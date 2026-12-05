@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { addDays, dayLabel, isISODate, toISODate } from "./dates";
+import { addDays, dayLabel, isISODate, toISODate, weekDays } from "./dates";
 
 describe("dates", () => {
   it("toISODate używa czasu lokalnego, nie UTC", () => {
@@ -21,9 +21,17 @@ describe("dates", () => {
   });
 
   it("dayLabel nazywa dziś, wczoraj i jutro", () => {
-    expect(dayLabel("2026-12-05", "2026-12-05")).toBe("Dziś");
+    expect(dayLabel("2026-12-05", "2026-12-05")).toBe("Dzisiaj");
     expect(dayLabel("2026-12-04", "2026-12-05")).toBe("Wczoraj");
     expect(dayLabel("2026-12-06", "2026-12-05")).toBe("Jutro");
-    expect(dayLabel("2026-12-01", "2026-12-05")).toContain("grudnia");
+    expect(dayLabel("2026-12-01", "2026-12-05")).toBe("1 grudnia");
+  });
+
+  it("weekDays zaczyna tydzień w poniedziałek", () => {
+    const week = weekDays("2026-12-05"); // sobota
+    expect(week[0]).toBe("2026-11-30");
+    expect(week[6]).toBe("2026-12-06");
+    expect(weekDays("2026-12-06")[0]).toBe("2026-11-30"); // niedziela należy do tego samego tygodnia
+    expect(weekDays("2026-11-30")[0]).toBe("2026-11-30");
   });
 });

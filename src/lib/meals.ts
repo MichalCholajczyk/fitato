@@ -2,7 +2,7 @@ import type { MealId } from "./types";
 
 export const MEALS: { id: MealId; label: string }[] = [
   { id: "breakfast", label: "Śniadanie" },
-  { id: "second_breakfast", label: "II śniadanie" },
+  { id: "second_breakfast", label: "Drugie śniadanie" },
   { id: "lunch", label: "Obiad" },
   { id: "snack", label: "Podwieczorek" },
   { id: "dinner", label: "Kolacja" },
