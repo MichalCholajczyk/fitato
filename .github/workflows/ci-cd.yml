@@ -1,0 +1,31 @@
+# Potok CI/CD Fitato.
+# Teraz: każdy push i pull request przechodzi sprawdzenie typów, testy i build.
+# Po podłączeniu Vercela dojdzie job "deploy": wdroży main na produkcję tylko wtedy, gdy ten job przejdzie.
+name: CI/CD
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    name: Typy, testy i build
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 26
+          cache: npm
+      - name: Instalacja zależności
+        run: npm ci
+      - name: Sprawdzenie typów
+        run: npm run typecheck
+      - name: Testy jednostkowe
+        run: npm test
+      - name: Build
+        run: npm run build
