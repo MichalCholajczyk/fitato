@@ -65,7 +65,7 @@ export function AuthPage({ mode }: { mode: "login" | "register" }) {
       <form onSubmit={submit} noValidate className="card grid gap-3 p-5">
         <h2 className="mb-1 text-lg font-bold">{register ? "Załóż konto" : "Zaloguj się"}</h2>
         {!supabaseConfigured && (
-          <FormError>Brak konfiguracji Supabase: uzupełnij plik .env (VITE_SUPABASE_URL i VITE_SUPABASE_ANON_KEY).</FormError>
+          <FormError>Brak konfiguracji Supabase: uzupełnij plik .env (NEXT_PUBLIC_SUPABASE_URL i NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY).</FormError>
         )}
         <Field
           label="E-mail"

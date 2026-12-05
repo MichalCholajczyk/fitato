@@ -44,9 +44,11 @@ jobs:
     environment:
       name: produkcja
       url: ${{ steps.wdrozenie.outputs.url }}
+    # Identyfikatory zespołu i projektu Vercel nie są tajne (to samo co w .vercel/project.json po `vercel link`).
+    # Dostęp do konta daje dopiero token, więc tylko on jest sekretem.
     env:
-      VERCEL_ORG_ID: ${{ secrets.VERCEL_ORG_ID }}
-      VERCEL_PROJECT_ID: ${{ secrets.VERCEL_PROJECT_ID }}
+      VERCEL_ORG_ID: team_iwvn6C6aun1kiANlv2CEPfiJ
+      VERCEL_PROJECT_ID: prj_6jlRDcZMANdXfitrfyXqxPXH31j1
       VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
     steps:
       - uses: actions/checkout@v5

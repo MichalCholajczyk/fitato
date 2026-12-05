@@ -4,7 +4,7 @@
 
 Studencka podróbka licznika kalorii Fitatu, zrobiona na przedmiot „wdrożenie aplikacji”. Zamiast szukać produktów w bazie robisz zdjęcie talerza albo opisujesz posiłek, a kalorie i makroskładniki szacuje AI (Claude). Szacunek zawsze można poprawić przed zapisem, a bez AI działa zwykły wpis ręczny.
 
-**Strona:** _adres z Vercela, uzupełnij po pierwszym wdrożeniu_
+**Strona:** https://fitato-sigma.vercel.app
 
 > Fitato to studencki projekt-parodia, niezwiązany z Fitatu®.
 
@@ -55,10 +55,12 @@ Lokalna wersja i produkcja korzystają z tej samej bazy Supabase. To świadome u
 
 | Zmienna | Skąd wziąć | Gdzie ustawić |
 |---|---|---|
-| `VITE_SUPABASE_URL` | panel Supabase → przycisk **Connect** (albo Project Settings → API Keys): Project URL | lokalnie w `.env`; na produkcji w Vercel: projekt → Settings → Environment Variables, środowisko **Production** |
-| `VITE_SUPABASE_ANON_KEY` | to samo miejsce: klucz **publishable** (`sb_publishable_…`). Stary klucz `anon` też działa, ale Supabase go wycofuje | jak wyżej |
+| `NEXT_PUBLIC_SUPABASE_URL` | panel Supabase → przycisk **Connect** (albo Project Settings → API Keys): Project URL | lokalnie w `.env`; na produkcji ustawia ją integracja Supabase w Vercelu |
+| `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY` | to samo miejsce: klucz **publishable** (`sb_publishable_…`) | jak wyżej |
 
-Obie wartości są publiczne z założenia, bo trafiają do kodu w przeglądarce. Dane chronią reguły RLS w bazie. Nigdy nie wpisuj tu klucza `service_role` ani `sb_secret_…`. Plik `.env` jest w `.gitignore`.
+Nazwy pochodzą z integracji Supabase ↔ Vercel. Projekt Vercel jest połączony z projektem Supabase, a integracja sama dodaje te zmienne do Vercela i je aktualizuje, np. po wymianie kluczy. Są typu Config, więc `vercel pull` w CI może je odczytać. Integracja dodaje też zmienne tajne typu Secret (`SUPABASE_SERVICE_ROLE_KEY`, `SUPABASE_SECRET_KEY`, `POSTGRES_PASSWORD` i inne). Aplikacja ich nie używa, a `envPrefix: "NEXT_PUBLIC_"` w `vite.config.ts` przepuszcza do kodu w przeglądarce wyłącznie zmienne z tym przedrostkiem. Dlatego nigdy nie nadawaj go niczemu tajnemu.
+
+Obie wartości są publiczne z założenia, bo trafiają do kodu w przeglądarce. Dane chronią reguły RLS w bazie. Nigdy nie wpisuj do `.env` klucza `service_role` ani `sb_secret_…`. Plik `.env` jest w `.gitignore`.
 
 Vite wpisuje te zmienne do kodu podczas buildu, więc po ich zmianie w Vercelu trzeba ponownie uruchomić wdrożenie.
 
@@ -93,24 +95,17 @@ push albo pull request ─► „Typy, testy i build”: npm ci, typecheck, test
 ```
 
 - Zmiana, która nie przechodzi testów, nie trafia na stronę.
-- `vercel.json` wyłącza wdrożenia z Gita (`"git": { "deploymentEnabled": false }`). Nawet jeśli ktoś podłączy repozytorium w Vercelu, strona zmienia się tylko przez ten potok.
+- Repozytorium jest podłączone do projektu Vercel, ale `vercel.json` wyłącza wdrożenia z Gita (`"git": { "deploymentEnabled": false }`), więc strona zmienia się tylko przez ten potok.
 - Historia: zakładka **Actions** na GitHubie (który commit, kto, kiedy, wynik testów), środowisko **produkcja** w repozytorium (adres każdego wdrożenia) i lista Deployments w panelu Vercel.
 
 Jednorazowa konfiguracja (robi ją właściciel kont):
 
-1. Konto Vercel (logowanie przez GitHub), potem w folderze projektu:
-   ```bash
-   npx vercel@68 login
-   npx vercel@68 link     # nowy projekt „fitato”, wykryte ustawienia Vite zostaw bez zmian
-   ```
-   `link` tworzy plik `.vercel/project.json` (folder jest w `.gitignore`) z polami `orgId` i `projectId`.
-2. W Vercel: projekt → Settings → Environment Variables → `VITE_SUPABASE_URL` i `VITE_SUPABASE_ANON_KEY` dla środowiska **Production**. Nie oznaczaj ich jako **Sensitive** (w CLI: `--no-sensitive`, typ Config): to wartości publiczne, a build w GitHub Actions musi je odczytać przez `vercel pull`.
-3. Token: vercel.com → Account Settings → Tokens → Create.
-4. GitHub: repozytorium → Settings → Secrets and variables → Actions → **New repository secret**, trzy sekrety:
-   - `VERCEL_TOKEN`: token z punktu 3,
-   - `VERCEL_ORG_ID`: wartość `orgId`,
-   - `VERCEL_PROJECT_ID`: wartość `projectId`.
-5. Push na `main`. Jeśli ostatni przebieg padł na wdrożeniu, bo sekretów jeszcze nie było: Actions → ten przebieg → **Re-run failed jobs**. Adres strony pojawi się w podsumowaniu przebiegu.
+1. Konto Vercel (logowanie przez GitHub) i projekt `fitato` zaimportowany z tego repozytorium, z wykrytymi ustawieniami Vite.
+2. Integracja Supabase w Vercelu, połączona z projektem Supabase. Dodaje zmienne środowiskowe (patrz wyżej), więc nie wpisuje się ich ręcznie.
+3. `VERCEL_ORG_ID` i `VERCEL_PROJECT_ID` są wpisane w `ci-cd.yml`. To identyfikatory, nie sekrety. Lokalnie zapisuje je `npx vercel@68 link` w `.vercel/project.json` (folder jest w `.gitignore`).
+4. Token: vercel.com → Account Settings → Tokens → Create.
+5. GitHub: repozytorium → Settings → Secrets and variables → Actions → **New repository secret** `VERCEL_TOKEN` z tokenem z punktu 4. To jedyny sekret potoku.
+6. Push na `main`. Jeśli ostatni przebieg padł na wdrożeniu, bo sekretu jeszcze nie było: Actions → ten przebieg → **Re-run failed jobs**. Adres strony pojawi się w podsumowaniu przebiegu.
 
 ### Nagłówki bezpieczeństwa
 
